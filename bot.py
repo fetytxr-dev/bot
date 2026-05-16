@@ -19,8 +19,8 @@ from aiogram.types import (
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
-BOT_TOKEN = "8653421376:AAF6twAHY1qYEz2unE9nCT_AcTeFVmLWYms"
-MANAGER = "@Binance_sefety"
+BOT_TOKEN = "8613659350:AAGkH-uRU7Tq0l0R5v5V_c-_3i0XARbxFt0"
+MANAGER = "@binanceNFT_help"
 IMAGES_DIR = Path("images")
 
 # ─── Database ────────────────────────────────────────────────────────────────
