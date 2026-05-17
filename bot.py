@@ -20,7 +20,7 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 BOT_TOKEN = "8613659350:AAGkH-uRU7Tq0l0R5v5V_c-_3i0XARbxFt0"
-MANAGER = "@binanceNFT_help"
+MANAGER = "@Binance_menage"
 IMAGES_DIR = Path("images")
 
 # ─── Database ────────────────────────────────────────────────────────────────
