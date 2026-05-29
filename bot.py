@@ -19,7 +19,7 @@ from aiogram.types import (
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
-BOT_TOKEN = "8613659350:AAGkH-uRU7Tq0l0R5v5V_c-_3i0XARbxFt0"
+BOT_TOKEN = "8859532303:AAHWjpJ9CIEtRupQMyJvo3uE-uj5bGvo3OM"
 MANAGER = "@Binance_menage"
 IMAGES_DIR = Path("images")
 
